@@ -1,6 +1,6 @@
 # Dawn of War IV QWERTY rebinds
 
-A Warcraft III–style grid layout for *Warhammer 40,000: Dawn of War IV*. Command, build, produce, research and wargear actions sit on **QWERT / ASDFG / ZXCVB**. Attack move is **A**, as in Warcraft III.
+A QWERTY style grid layout for *Warhammer 40,000: Dawn of War IV*. Command, build, produce, research and wargear actions with **QWERT / ASDFG / ZXCVB**. Attack move is **A**, as god intended.
 
 Copy `HotkeyPreset_Custom.json` into the game's Documents folder (see [Install](#install)). The `id` values in the file are the game's own binding IDs. Do not invent new ones; the game ignores unknown IDs.
 
