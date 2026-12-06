@@ -11,7 +11,7 @@ Copy `HotkeyPreset_Custom.json` into the game's Documents folder (see [Install](
 | Action | Key |
 | --- | --- |
 | Pan | Arrow keys, screen edge, or middle-mouse drag (WASD unbound) |
-| Rotate clockwise / counter-clockwise | Mouse forward / back buttons (Q and E unbound) |
+| Rotate clockwise / counter-clockwise | Mouse 5 / Mouse 4 (Q and E unbound) |
 | Zoom | Mouse wheel, Page Up / Page Down |
 | Free look | Alt |
 | Reset | Backspace |
